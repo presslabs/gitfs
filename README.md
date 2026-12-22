@@ -11,6 +11,10 @@ remote.
 gitfs was developed by the awesome engineering team at [Presslabs](https://www.presslabs.com/),
 a Managed WordPress Hosting provider.
 
+> This repository contains the original Python implementation of GitFS.
+> Vlad Temian maintains a [Rust rewrite](https://github.com/vtemian/gitfs)
+> with installation instructions and documentation at [gitfs.md](https://gitfs.md/).
+
 ## What's its purpose?
 
 gitfs was designed to bring the full powers of git to everyone, no matter how
